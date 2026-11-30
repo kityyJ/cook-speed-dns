@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30 02:09:45 UTC",
+  "generated_at": "2026-11-30 12:10:54 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 25,
+    "ct": 28,
     "cu": 120,
     "cmcc": 26,
-    "all": 248
+    "all": 227
   },
   "healthy_sources": 20,
   "failed_sources": 0,
-  "filtered_slow": 4,
+  "filtered_slow": 21,
   "sources": [
     {
       "group": "ct",
@@ -90,7 +90,7 @@
       "name": "ZhiXuan 镜像",
       "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
       "ok": true,
-      "count": 10,
+      "count": 1,
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "name": "WeTest 三网",
       "url": "https://bestcf.pages.dev/wetest/ipv4.txt",
       "ok": true,
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
