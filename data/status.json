@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04 18:55:21 UTC",
+  "generated_at": "2026-12-05 01:42:39 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 28,
+    "ct": 26,
     "cu": 120,
     "cmcc": 26,
-    "all": 204
+    "all": 232
   },
   "healthy_sources": 20,
   "failed_sources": 0,
-  "filtered_slow": 30,
+  "filtered_slow": 17,
   "sources": [
     {
       "group": "ct",
@@ -90,7 +90,7 @@
       "name": "ZhiXuan 镜像",
       "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
       "ok": true,
-      "count": 1,
+      "count": 10,
       "error": ""
     },
     {
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 41,
+      "count": 39,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 33,
+      "count": 32,
       "error": ""
     },
     {
@@ -171,7 +171,7 @@
       "name": "天诚 多地区",
       "url": "https://bestcf.pages.dev/tiancheng/all.txt",
       "ok": true,
-      "count": 6,
+      "count": 15,
       "error": ""
     },
     {
