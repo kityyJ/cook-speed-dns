@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13 14:57:20 UTC",
+  "generated_at": "2026-12-14 05:33:22 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 26,
+    "ct": 29,
     "cu": 120,
     "cmcc": 26,
-    "all": 206
+    "all": 254
   },
   "healthy_sources": 20,
   "failed_sources": 0,
-  "filtered_slow": 26,
+  "filtered_slow": 19,
   "sources": [
     {
       "group": "ct",
@@ -90,7 +90,7 @@
       "name": "ZhiXuan 镜像",
       "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
       "ok": true,
-      "count": 1,
+      "count": 10,
       "error": ""
     },
     {
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 40,
+      "count": 41,
       "error": ""
     },
     {
@@ -171,7 +171,7 @@
       "name": "天诚 多地区",
       "url": "https://bestcf.pages.dev/tiancheng/all.txt",
       "ok": true,
-      "count": 8,
+      "count": 24,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "name": "Gslege 测速",
       "url": "https://bestcf.pages.dev/gslege/Cfxyz.txt",
       "ok": true,
-      "count": 3,
+      "count": 12,
       "error": ""
     },
     {
