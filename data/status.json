@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17 19:14:39 UTC",
+  "generated_at": "2026-12-17 23:00:13 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 46,
+    "ct": 66,
     "cu": 120,
-    "cmcc": 46,
-    "all": 251
+    "cmcc": 66,
+    "all": 267
   },
   "healthy_sources": 16,
   "failed_sources": 4,
-  "filtered_slow": 30,
+  "filtered_slow": 33,
   "sources": [
     {
       "group": "ct",
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 38,
+      "count": 36,
       "error": ""
     },
     {
