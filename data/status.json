@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18 08:03:43 UTC",
+  "generated_at": "2026-12-18 14:54:23 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 28,
+    "ct": 29,
     "cu": 120,
     "cmcc": 26,
-    "all": 216
+    "all": 206
   },
   "healthy_sources": 20,
   "failed_sources": 0,
-  "filtered_slow": 24,
+  "filtered_slow": 31,
   "sources": [
     {
       "group": "ct",
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
@@ -171,7 +171,7 @@
       "name": "天诚 多地区",
       "url": "https://bestcf.pages.dev/tiancheng/all.txt",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
