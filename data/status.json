@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18 19:39:32 UTC",
+  "generated_at": "2026-12-18 23:33:18 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 49,
+    "ct": 69,
     "cu": 120,
-    "cmcc": 46,
-    "all": 228
+    "cmcc": 66,
+    "all": 253
   },
   "healthy_sources": 16,
   "failed_sources": 4,
-  "filtered_slow": 46,
+  "filtered_slow": 47,
   "sources": [
     {
       "group": "ct",
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 40,
+      "count": 42,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "name": "Gslege 测速",
       "url": "https://bestcf.pages.dev/gslege/Cfxyz.txt",
       "ok": true,
-      "count": 3,
+      "count": 12,
       "error": ""
     },
     {
