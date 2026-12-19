@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19 08:29:03 UTC",
+  "generated_at": "2026-12-19 14:33:00 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 30,
+    "ct": 31,
     "cu": 120,
     "cmcc": 26,
-    "all": 214
+    "all": 209
   },
   "healthy_sources": 20,
   "failed_sources": 0,
-  "filtered_slow": 24,
+  "filtered_slow": 31,
   "sources": [
     {
       "group": "ct",
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "error": ""
     },
     {
