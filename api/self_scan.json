@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:26:59+00:00",
+  "generated_at": "2026-12-20T09:34:16+00:00",
   "source": "https://www.cloudflare.com/ips-v4",
   "measurement_origin": "github-hosted",
   "carrier_verified": false,
@@ -9,756 +9,392 @@
     "www.jia.nz"
   ],
   "scanned": 480,
-  "passed": 82,
+  "passed": 80,
   "items": [
     {
-      "ip": "172.64.90.227",
+      "ip": "190.93.246.186",
       "ok": true,
-      "ttfb_ms": 87.6,
-      "total_ms": 87.7,
+      "ttfb_ms": 80.4,
+      "total_ms": 80.6,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 12.2,
-          "ttfb_ms": 83.5,
-          "total_ms": 83.6,
+          "tcp_ms": 2.8,
+          "tls_ms": 11.6,
+          "ttfb_ms": 77.0,
+          "total_ms": 77.2,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 5.8,
-          "tls_ms": 14.2,
-          "ttfb_ms": 91.7,
-          "total_ms": 91.8,
+          "tcp_ms": 3.0,
+          "tls_ms": 14.1,
+          "ttfb_ms": 83.8,
+          "total_ms": 84.0,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "190.93.246.192",
+      "ip": "104.24.246.213",
       "ok": true,
-      "ttfb_ms": 87.6,
-      "total_ms": 87.7,
+      "ttfb_ms": 84.0,
+      "total_ms": 84.2,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 13.8,
-          "ttfb_ms": 83.5,
-          "total_ms": 83.5,
+          "tcp_ms": 1.9,
+          "tls_ms": 15.2,
+          "ttfb_ms": 82.8,
+          "total_ms": 82.9,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 7.1,
-          "tls_ms": 13.0,
-          "ttfb_ms": 91.7,
-          "total_ms": 91.8,
+          "tcp_ms": 3.1,
+          "tls_ms": 14.8,
+          "ttfb_ms": 85.2,
+          "total_ms": 85.4,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "188.114.98.44",
+      "ip": "190.93.246.22",
       "ok": true,
-      "ttfb_ms": 88.5,
+      "ttfb_ms": 85.8,
+      "total_ms": 86.0,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.5,
+          "tls_ms": 10.8,
+          "ttfb_ms": 76.6,
+          "total_ms": 76.7,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 6.1,
+          "tls_ms": 12.9,
+          "ttfb_ms": 95.1,
+          "total_ms": 95.3,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.20.15.135",
+      "ok": true,
+      "ttfb_ms": 86.2,
+      "total_ms": 86.3,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.6,
+          "tls_ms": 15.5,
+          "ttfb_ms": 83.8,
+          "total_ms": 84.0,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.2,
+          "tls_ms": 11.3,
+          "ttfb_ms": 88.5,
+          "total_ms": 88.6,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.24.196.242",
+      "ok": true,
+      "ttfb_ms": 87.3,
+      "total_ms": 87.8,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.8,
+          "tls_ms": 13.2,
+          "ttfb_ms": 83.1,
+          "total_ms": 83.2,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.9,
+          "tls_ms": 13.1,
+          "ttfb_ms": 91.5,
+          "total_ms": 92.5,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.25.127.88",
+      "ok": true,
+      "ttfb_ms": 88.3,
       "total_ms": 88.5,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 7.0,
-          "tls_ms": 12.6,
-          "ttfb_ms": 84.8,
-          "total_ms": 84.8,
+          "tcp_ms": 2.9,
+          "tls_ms": 13.2,
+          "ttfb_ms": 79.7,
+          "total_ms": 79.9,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 7.1,
-          "tls_ms": 12.5,
-          "ttfb_ms": 92.2,
-          "total_ms": 92.3,
+          "tcp_ms": 2.7,
+          "tls_ms": 12.7,
+          "ttfb_ms": 96.9,
+          "total_ms": 97.0,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "173.245.49.143",
+      "ip": "188.114.97.182",
       "ok": true,
-      "ttfb_ms": 89.4,
-      "total_ms": 89.5,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.6,
-          "tls_ms": 11.9,
-          "ttfb_ms": 85.4,
-          "total_ms": 85.5,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 11.6,
-          "ttfb_ms": 93.4,
-          "total_ms": 93.5,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "190.93.246.205",
-      "ok": true,
-      "ttfb_ms": 89.9,
-      "total_ms": 90.0,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.4,
-          "tls_ms": 15.3,
-          "ttfb_ms": 89.6,
-          "total_ms": 89.7,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.2,
-          "tls_ms": 13.1,
-          "ttfb_ms": 90.2,
-          "total_ms": 90.3,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "172.66.143.197",
-      "ok": true,
-      "ttfb_ms": 90.2,
-      "total_ms": 90.3,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.6,
-          "tls_ms": 11.5,
-          "ttfb_ms": 88.0,
-          "total_ms": 88.0,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 12.1,
-          "ttfb_ms": 92.5,
-          "total_ms": 92.6,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "172.67.148.195",
-      "ok": true,
-      "ttfb_ms": 91.2,
+      "ttfb_ms": 91.0,
       "total_ms": 91.2,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 7.6,
+          "tcp_ms": 3.6,
+          "tls_ms": 12.1,
+          "ttfb_ms": 81.3,
+          "total_ms": 81.4,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 1.9,
+          "tls_ms": 9.3,
+          "ttfb_ms": 100.8,
+          "total_ms": 101.0,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "162.159.135.18",
+      "ok": true,
+      "ttfb_ms": 92.0,
+      "total_ms": 92.1,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.6,
+          "tls_ms": 13.9,
+          "ttfb_ms": 94.0,
+          "total_ms": 94.1,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.6,
           "tls_ms": 12.4,
-          "ttfb_ms": 87.3,
-          "total_ms": 87.3,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.5,
-          "tls_ms": 16.1,
-          "ttfb_ms": 95.2,
-          "total_ms": 95.2,
+          "ttfb_ms": 90.0,
+          "total_ms": 90.1,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "141.101.122.165",
+      "ip": "188.114.99.247",
       "ok": true,
-      "ttfb_ms": 92.1,
-      "total_ms": 92.2,
+      "ttfb_ms": 93.0,
+      "total_ms": 93.2,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.5,
-          "tls_ms": 13.2,
-          "ttfb_ms": 90.7,
-          "total_ms": 90.8,
+          "tcp_ms": 3.1,
+          "tls_ms": 14.7,
+          "ttfb_ms": 90.0,
+          "total_ms": 90.1,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.9,
-          "tls_ms": 13.1,
-          "ttfb_ms": 93.4,
-          "total_ms": 93.5,
+          "tcp_ms": 2.0,
+          "tls_ms": 14.8,
+          "ttfb_ms": 96.1,
+          "total_ms": 96.3,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "162.159.151.81",
-      "ok": true,
-      "ttfb_ms": 92.2,
-      "total_ms": 92.3,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.6,
-          "tls_ms": 15.6,
-          "ttfb_ms": 91.5,
-          "total_ms": 91.7,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 15.7,
-          "ttfb_ms": 92.8,
-          "total_ms": 92.9,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "172.67.85.58",
-      "ok": true,
-      "ttfb_ms": 92.7,
-      "total_ms": 92.8,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.6,
-          "tls_ms": 14.1,
-          "ttfb_ms": 92.9,
-          "total_ms": 93.0,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.4,
-          "tls_ms": 11.1,
-          "ttfb_ms": 92.5,
-          "total_ms": 92.6,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "173.245.49.97",
-      "ok": true,
-      "ttfb_ms": 92.7,
-      "total_ms": 92.8,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 12.0,
-          "ttfb_ms": 85.2,
-          "total_ms": 85.3,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 13.1,
-          "ttfb_ms": 100.2,
-          "total_ms": 100.4,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "190.93.245.93",
-      "ok": true,
-      "ttfb_ms": 92.7,
-      "total_ms": 92.8,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.9,
-          "tls_ms": 12.9,
-          "ttfb_ms": 85.3,
-          "total_ms": 85.4,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.3,
-          "tls_ms": 15.6,
-          "ttfb_ms": 100.1,
-          "total_ms": 100.1,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "188.114.98.220",
-      "ok": true,
-      "ttfb_ms": 93.1,
-      "total_ms": 93.1,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 12.2,
-          "ttfb_ms": 83.9,
-          "total_ms": 83.9,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 15.4,
-          "ttfb_ms": 102.2,
-          "total_ms": 102.3,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.26.11.106",
-      "ok": true,
-      "ttfb_ms": 93.6,
-      "total_ms": 93.8,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 12.9,
-          "ttfb_ms": 91.7,
-          "total_ms": 91.9,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.8,
-          "tls_ms": 16.9,
-          "ttfb_ms": 95.5,
-          "total_ms": 95.6,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.20.27.66",
+      "ip": "173.245.49.96",
       "ok": true,
       "ttfb_ms": 94.0,
-      "total_ms": 94.1,
+      "total_ms": 94.2,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 12.4,
-          "ttfb_ms": 96.9,
-          "total_ms": 97.0,
+          "tcp_ms": 3.0,
+          "tls_ms": 14.5,
+          "ttfb_ms": 92.2,
+          "total_ms": 92.3,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.3,
-          "tls_ms": 13.2,
-          "ttfb_ms": 91.0,
-          "total_ms": 91.2,
+          "tcp_ms": 3.0,
+          "tls_ms": 14.6,
+          "ttfb_ms": 95.8,
+          "total_ms": 96.0,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "104.25.60.234",
+      "ip": "141.101.113.220",
       "ok": true,
-      "ttfb_ms": 94.9,
+      "ttfb_ms": 94.2,
+      "total_ms": 94.5,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.6,
+          "tls_ms": 18.1,
+          "ttfb_ms": 104.6,
+          "total_ms": 104.9,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.9,
+          "tls_ms": 10.9,
+          "ttfb_ms": 83.8,
+          "total_ms": 84.0,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.24.136.127",
+      "ok": true,
+      "ttfb_ms": 94.5,
+      "total_ms": 94.6,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 3.0,
+          "tls_ms": 11.9,
+          "ttfb_ms": 93.2,
+          "total_ms": 93.3,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.4,
+          "tls_ms": 15.6,
+          "ttfb_ms": 95.8,
+          "total_ms": 95.9,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.27.99.200",
+      "ok": true,
+      "ttfb_ms": 94.7,
+      "total_ms": 94.8,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 3.5,
+          "tls_ms": 12.1,
+          "ttfb_ms": 90.1,
+          "total_ms": 90.2,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.9,
+          "tls_ms": 13.1,
+          "ttfb_ms": 99.3,
+          "total_ms": 99.5,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.25.45.234",
+      "ok": true,
+      "ttfb_ms": 95.1,
       "total_ms": 95.2,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 5.8,
-          "tls_ms": 12.5,
-          "ttfb_ms": 94.0,
-          "total_ms": 94.2,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.0,
-          "tls_ms": 14.9,
-          "ttfb_ms": 95.8,
-          "total_ms": 96.1,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.19.167.174",
-      "ok": true,
-      "ttfb_ms": 95.1,
-      "total_ms": 95.3,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.1,
-          "tls_ms": 12.9,
-          "ttfb_ms": 86.5,
-          "total_ms": 86.8,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 15.5,
-          "ttfb_ms": 103.7,
-          "total_ms": 103.9,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "190.93.245.205",
-      "ok": true,
-      "ttfb_ms": 95.3,
-      "total_ms": 95.3,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.9,
-          "tls_ms": 13.8,
-          "ttfb_ms": 98.3,
-          "total_ms": 98.3,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 15.6,
-          "ttfb_ms": 92.3,
-          "total_ms": 92.4,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.27.88.96",
-      "ok": true,
-      "ttfb_ms": 95.4,
-      "total_ms": 95.6,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 12.7,
-          "ttfb_ms": 96.8,
-          "total_ms": 96.9,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.1,
-          "tls_ms": 13.0,
-          "ttfb_ms": 94.1,
-          "total_ms": 94.2,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.25.188.38",
-      "ok": true,
-      "ttfb_ms": 95.6,
-      "total_ms": 95.7,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 13.8,
-          "ttfb_ms": 98.2,
-          "total_ms": 98.4,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 13.0,
-          "ttfb_ms": 92.9,
-          "total_ms": 93.0,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.18.23.98",
-      "ok": true,
-      "ttfb_ms": 95.8,
-      "total_ms": 95.9,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.5,
-          "tls_ms": 12.3,
-          "ttfb_ms": 93.7,
-          "total_ms": 93.8,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.2,
-          "tls_ms": 12.5,
-          "ttfb_ms": 97.8,
-          "total_ms": 98.1,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.25.35.15",
-      "ok": true,
-      "ttfb_ms": 96.2,
-      "total_ms": 96.3,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.5,
-          "tls_ms": 13.1,
-          "ttfb_ms": 89.1,
-          "total_ms": 89.3,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.3,
-          "tls_ms": 13.6,
-          "ttfb_ms": 103.2,
-          "total_ms": 103.3,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.24.78.126",
-      "ok": true,
-      "ttfb_ms": 96.3,
-      "total_ms": 96.4,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.3,
-          "tls_ms": 13.5,
-          "ttfb_ms": 89.0,
-          "total_ms": 89.0,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.9,
-          "tls_ms": 18.1,
-          "ttfb_ms": 103.7,
-          "total_ms": 103.8,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "188.114.96.242",
-      "ok": true,
-      "ttfb_ms": 96.5,
-      "total_ms": 96.6,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 16.8,
-          "ttfb_ms": 88.5,
-          "total_ms": 88.6,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.9,
-          "tls_ms": 12.9,
-          "ttfb_ms": 104.5,
-          "total_ms": 104.6,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.25.3.36",
-      "ok": true,
-      "ttfb_ms": 96.2,
-      "total_ms": 96.7,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.0,
-          "tls_ms": 11.6,
-          "ttfb_ms": 100.3,
-          "total_ms": 101.0,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.7,
-          "tls_ms": 14.5,
+          "tcp_ms": 2.9,
+          "tls_ms": 11.9,
           "ttfb_ms": 92.2,
           "total_ms": 92.3,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.25.132.8",
-      "ok": true,
-      "ttfb_ms": 96.2,
-      "total_ms": 97.0,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 7.2,
-          "tls_ms": 13.0,
-          "ttfb_ms": 88.5,
-          "total_ms": 88.7,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 7.2,
-          "tls_ms": 13.6,
-          "ttfb_ms": 103.9,
-          "total_ms": 105.3,
+          "tcp_ms": 3.7,
+          "tls_ms": 16.0,
+          "ttfb_ms": 98.0,
+          "total_ms": 98.2,
           "body_bytes": 15872
         }
       }
     },
     {
-      "ip": "190.93.245.134",
+      "ip": "188.114.96.229",
       "ok": true,
-      "ttfb_ms": 97.0,
-      "total_ms": 97.2,
+      "ttfb_ms": 95.2,
+      "total_ms": 95.3,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.6,
-          "tls_ms": 12.5,
-          "ttfb_ms": 95.5,
-          "total_ms": 95.6,
+          "tcp_ms": 3.2,
+          "tls_ms": 12.8,
+          "ttfb_ms": 96.1,
+          "total_ms": 96.3,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 11.6,
-          "tls_ms": 12.4,
-          "ttfb_ms": 98.5,
-          "total_ms": 98.7,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "104.16.98.127",
-      "ok": true,
-      "ttfb_ms": 97.1,
-      "total_ms": 97.2,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.3,
-          "tls_ms": 12.3,
-          "ttfb_ms": 92.8,
-          "total_ms": 92.9,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.9,
-          "tls_ms": 13.0,
-          "ttfb_ms": 101.4,
-          "total_ms": 101.5,
-          "body_bytes": 15872
-        }
-      }
-    },
-    {
-      "ip": "188.114.99.195",
-      "ok": true,
-      "ttfb_ms": 97.2,
-      "total_ms": 97.3,
-      "checks": {
-        "cook.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.8,
-          "tls_ms": 14.4,
-          "ttfb_ms": 100.2,
-          "total_ms": 100.3,
-          "body_bytes": 16384
-        },
-        "www.jia.nz": {
-          "ok": true,
-          "status": 200,
-          "tcp_ms": 6.9,
-          "tls_ms": 16.3,
+          "tcp_ms": 3.1,
+          "tls_ms": 15.9,
           "ttfb_ms": 94.2,
           "total_ms": 94.3,
           "body_bytes": 15872
@@ -766,27 +402,391 @@
       }
     },
     {
-      "ip": "104.17.165.225",
+      "ip": "172.67.131.29",
       "ok": true,
-      "ttfb_ms": 98.1,
-      "total_ms": 98.2,
+      "ttfb_ms": 95.4,
+      "total_ms": 95.6,
       "checks": {
         "cook.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 7.3,
-          "tls_ms": 13.8,
+          "tcp_ms": 2.6,
+          "tls_ms": 11.8,
           "ttfb_ms": 98.2,
-          "total_ms": 98.3,
+          "total_ms": 98.4,
           "body_bytes": 16384
         },
         "www.jia.nz": {
           "ok": true,
           "status": 200,
-          "tcp_ms": 6.6,
+          "tcp_ms": 2.8,
+          "tls_ms": 12.0,
+          "ttfb_ms": 92.6,
+          "total_ms": 92.7,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.25.133.15",
+      "ok": true,
+      "ttfb_ms": 95.6,
+      "total_ms": 95.7,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 1.8,
+          "tls_ms": 18.0,
+          "ttfb_ms": 100.8,
+          "total_ms": 100.9,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.6,
+          "tls_ms": 16.1,
+          "ttfb_ms": 90.4,
+          "total_ms": 90.5,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "190.93.245.244",
+      "ok": true,
+      "ttfb_ms": 95.8,
+      "total_ms": 96.0,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 7.4,
+          "tls_ms": 11.2,
+          "ttfb_ms": 92.0,
+          "total_ms": 92.2,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.7,
+          "tls_ms": 11.7,
+          "ttfb_ms": 99.6,
+          "total_ms": 99.7,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.27.16.101",
+      "ok": true,
+      "ttfb_ms": 96.7,
+      "total_ms": 96.9,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 1.8,
+          "tls_ms": 17.3,
+          "ttfb_ms": 92.4,
+          "total_ms": 92.6,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.1,
+          "tls_ms": 12.9,
+          "ttfb_ms": 101.0,
+          "total_ms": 101.2,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "188.114.96.161",
+      "ok": true,
+      "ttfb_ms": 97.1,
+      "total_ms": 97.2,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.4,
+          "tls_ms": 13.0,
+          "ttfb_ms": 103.2,
+          "total_ms": 103.3,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.1,
+          "tls_ms": 16.4,
+          "ttfb_ms": 90.9,
+          "total_ms": 91.0,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "141.101.115.69",
+      "ok": true,
+      "ttfb_ms": 97.7,
+      "total_ms": 97.8,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.7,
+          "tls_ms": 12.5,
+          "ttfb_ms": 93.5,
+          "total_ms": 93.7,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.6,
+          "tls_ms": 12.9,
+          "ttfb_ms": 101.8,
+          "total_ms": 102.0,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.19.244.224",
+      "ok": true,
+      "ttfb_ms": 98.2,
+      "total_ms": 98.3,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.5,
+          "tls_ms": 16.8,
+          "ttfb_ms": 96.6,
+          "total_ms": 96.7,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 3.9,
+          "tls_ms": 15.6,
+          "ttfb_ms": 99.7,
+          "total_ms": 99.9,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.18.221.25",
+      "ok": true,
+      "ttfb_ms": 98.3,
+      "total_ms": 98.5,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.7,
+          "tls_ms": 14.1,
+          "ttfb_ms": 96.6,
+          "total_ms": 96.8,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.9,
+          "tls_ms": 11.8,
+          "ttfb_ms": 100.0,
+          "total_ms": 100.2,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.27.111.215",
+      "ok": true,
+      "ttfb_ms": 98.3,
+      "total_ms": 98.5,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.9,
+          "tls_ms": 12.7,
+          "ttfb_ms": 94.5,
+          "total_ms": 94.7,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 3.2,
+          "tls_ms": 26.6,
+          "ttfb_ms": 102.2,
+          "total_ms": 102.3,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "104.25.105.207",
+      "ok": true,
+      "ttfb_ms": 98.7,
+      "total_ms": 98.9,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 3.0,
+          "tls_ms": 14.2,
+          "ttfb_ms": 93.9,
+          "total_ms": 94.2,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 1.9,
+          "tls_ms": 13.9,
+          "ttfb_ms": 103.5,
+          "total_ms": 103.6,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "172.67.201.147",
+      "ok": true,
+      "ttfb_ms": 98.9,
+      "total_ms": 99.2,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.5,
+          "tls_ms": 17.8,
+          "ttfb_ms": 106.7,
+          "total_ms": 106.9,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 1.8,
+          "tls_ms": 14.3,
+          "ttfb_ms": 91.1,
+          "total_ms": 91.6,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "141.101.114.38",
+      "ok": true,
+      "ttfb_ms": 99.2,
+      "total_ms": 99.3,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.7,
+          "tls_ms": 12.2,
+          "ttfb_ms": 100.5,
+          "total_ms": 100.6,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.7,
+          "tls_ms": 13.1,
+          "ttfb_ms": 97.9,
+          "total_ms": 98.1,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "190.93.244.90",
+      "ok": true,
+      "ttfb_ms": 99.6,
+      "total_ms": 99.8,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.2,
           "tls_ms": 13.3,
-          "ttfb_ms": 98.0,
-          "total_ms": 98.0,
+          "ttfb_ms": 85.9,
+          "total_ms": 86.1,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.0,
+          "tls_ms": 10.4,
+          "ttfb_ms": 113.2,
+          "total_ms": 113.4,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "162.159.90.157",
+      "ok": true,
+      "ttfb_ms": 100.2,
+      "total_ms": 100.3,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.0,
+          "tls_ms": 13.2,
+          "ttfb_ms": 104.3,
+          "total_ms": 104.4,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.0,
+          "tls_ms": 15.4,
+          "ttfb_ms": 96.2,
+          "total_ms": 96.3,
+          "body_bytes": 15872
+        }
+      }
+    },
+    {
+      "ip": "190.93.246.231",
+      "ok": true,
+      "ttfb_ms": 101.7,
+      "total_ms": 101.9,
+      "checks": {
+        "cook.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 2.8,
+          "tls_ms": 12.8,
+          "ttfb_ms": 84.2,
+          "total_ms": 84.4,
+          "body_bytes": 16384
+        },
+        "www.jia.nz": {
+          "ok": true,
+          "status": 200,
+          "tcp_ms": 3.3,
+          "tls_ms": 27.0,
+          "ttfb_ms": 119.2,
+          "total_ms": 119.4,
           "body_bytes": 15872
         }
       }
