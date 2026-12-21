@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21 00:20:36 UTC",
+  "generated_at": "2026-12-21 06:09:42 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
     "ct": 27,
     "cu": 120,
     "cmcc": 26,
-    "all": 245
+    "all": 222
   },
   "healthy_sources": 20,
   "failed_sources": 0,
-  "filtered_slow": 7,
+  "filtered_slow": 21,
   "sources": [
     {
       "group": "ct",
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
@@ -171,7 +171,7 @@
       "name": "天诚 多地区",
       "url": "https://bestcf.pages.dev/tiancheng/all.txt",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
