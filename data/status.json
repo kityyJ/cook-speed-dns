@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25 17:21:15 UTC",
+  "generated_at": "2026-12-25 22:08:22 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 46,
+    "ct": 66,
     "cu": 120,
-    "cmcc": 46,
-    "all": 252
+    "cmcc": 66,
+    "all": 273
   },
   "healthy_sources": 16,
   "failed_sources": 4,
-  "filtered_slow": 30,
+  "filtered_slow": 27,
   "sources": [
     {
       "group": "ct",
@@ -126,7 +126,7 @@
       "name": "CFYes 三网",
       "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
       "ok": true,
-      "count": 17,
+      "count": 12,
       "error": ""
     },
     {
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 38,
+      "count": 36,
       "error": ""
     },
     {
