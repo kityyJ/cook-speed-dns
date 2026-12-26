@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26 15:37:59 UTC",
+  "generated_at": "2026-12-26 20:02:51 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 48,
+    "ct": 68,
     "cu": 120,
-    "cmcc": 46,
-    "all": 244
+    "cmcc": 66,
+    "all": 259
   },
   "healthy_sources": 16,
   "failed_sources": 4,
-  "filtered_slow": 39,
+  "filtered_slow": 41,
   "sources": [
     {
       "group": "ct",
