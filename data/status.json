@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-25 22:08:22 UTC",
+  "generated_at": "2026-12-26 02:35:11 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 66,
+    "ct": 26,
     "cu": 120,
-    "cmcc": 66,
-    "all": 273
+    "cmcc": 26,
+    "all": 224
   },
-  "healthy_sources": 16,
-  "failed_sources": 4,
-  "filtered_slow": 27,
+  "healthy_sources": 17,
+  "failed_sources": 3,
+  "filtered_slow": 15,
   "sources": [
     {
       "group": "ct",
       "group_title": "中国电信",
       "name": "CM 电信优选",
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/ct"
+      "ok": true,
+      "count": 6,
+      "error": ""
     },
     {
       "group": "ct",
       "group_title": "中国电信",
       "name": "LZ 电信",
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": ""
+      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt"
     },
     {
       "group": "ct",
@@ -44,9 +44,9 @@
       "group_title": "中国联通",
       "name": "LZ 联通",
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": ""
+      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt"
     },
     {
       "group": "cu",
@@ -62,9 +62,9 @@
       "group_title": "中国移动",
       "name": "CM 移动优选",
       "url": "https://addressesapi.090227.xyz/cmcc",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/cmcc"
+      "ok": true,
+      "count": 6,
+      "error": ""
     },
     {
       "group": "cmcc",
@@ -80,27 +80,27 @@
       "group_title": "全部优选",
       "name": "CM CloudFlareYes",
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/CloudFlareYes"
+      "ok": true,
+      "count": 15,
+      "error": ""
     },
     {
       "group": "all",
       "group_title": "全部优选",
       "name": "ZhiXuan 镜像",
       "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/ip.164746.xyz"
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "group": "all",
       "group_title": "全部优选",
       "name": "Mingyu BestCF",
       "url": "https://ipdb.api.030101.xyz/?type=bestcf&country=true",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "500 Server Error: Internal Server Error for url: https://ipdb.api.030101.xyz/?type=bestcf&country=true"
     },
     {
       "group": "all",
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 36,
+      "count": 37,
       "error": ""
     },
     {
