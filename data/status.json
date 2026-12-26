@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26 02:35:11 UTC",
+  "generated_at": "2026-12-26 08:59:40 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 26,
+    "ct": 28,
     "cu": 120,
     "cmcc": 26,
-    "all": 224
+    "all": 225
   },
-  "healthy_sources": 17,
-  "failed_sources": 3,
-  "filtered_slow": 15,
+  "healthy_sources": 20,
+  "failed_sources": 0,
+  "filtered_slow": 22,
   "sources": [
     {
       "group": "ct",
@@ -26,9 +26,9 @@
       "group_title": "中国电信",
       "name": "LZ 电信",
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt"
+      "error": ""
     },
     {
       "group": "ct",
@@ -44,9 +44,9 @@
       "group_title": "中国联通",
       "name": "LZ 联通",
       "url": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt"
+      "error": ""
     },
     {
       "group": "cu",
@@ -81,7 +81,7 @@
       "name": "CM CloudFlareYes",
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
       "ok": true,
-      "count": 15,
+      "count": 10,
       "error": ""
     },
     {
@@ -98,9 +98,9 @@
       "group_title": "全部优选",
       "name": "Mingyu BestCF",
       "url": "https://ipdb.api.030101.xyz/?type=bestcf&country=true",
-      "ok": false,
-      "count": 0,
-      "error": "500 Server Error: Internal Server Error for url: https://ipdb.api.030101.xyz/?type=bestcf&country=true"
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "group": "all",
@@ -126,7 +126,7 @@
       "name": "CFYes 三网",
       "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
       "ok": true,
-      "count": 12,
+      "count": 17,
       "error": ""
     },
     {
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 40,
+      "count": 41,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 37,
+      "count": 36,
       "error": ""
     },
     {
@@ -171,7 +171,7 @@
       "name": "天诚 多地区",
       "url": "https://bestcf.pages.dev/tiancheng/all.txt",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
