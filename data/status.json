@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27 02:47:30 UTC",
+  "generated_at": "2026-12-27 10:02:37 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 28,
+    "ct": 26,
     "cu": 120,
     "cmcc": 26,
-    "all": 229
+    "all": 219
   },
-  "healthy_sources": 20,
-  "failed_sources": 0,
-  "filtered_slow": 16,
+  "healthy_sources": 19,
+  "failed_sources": 1,
+  "filtered_slow": 14,
   "sources": [
     {
       "group": "ct",
@@ -80,9 +80,9 @@
       "group_title": "全部优选",
       "name": "CM CloudFlareYes",
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
-      "ok": true,
-      "count": 15,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='addressesapi.090227.xyz', port=443): Read timed out. (read timeout=20)"
     },
     {
       "group": "all",
@@ -135,7 +135,7 @@
       "name": "UOUIN 三网",
       "url": "https://bestcf.pages.dev/uouin/all.txt",
       "ok": true,
-      "count": 41,
+      "count": 40,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "name": "Gslege 测速",
       "url": "https://bestcf.pages.dev/gslege/Cfxyz.txt",
       "ok": true,
-      "count": 12,
+      "count": 3,
       "error": ""
     },
     {
