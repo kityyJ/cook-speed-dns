@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28 01:34:45 UTC",
+  "generated_at": "2026-12-28 08:48:14 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
     "ct": 26,
     "cu": 120,
     "cmcc": 26,
-    "all": 228
+    "all": 220
   },
   "healthy_sources": 19,
   "failed_sources": 1,
-  "filtered_slow": 15,
+  "filtered_slow": 20,
   "sources": [
     {
       "group": "ct",
@@ -90,7 +90,7 @@
       "name": "ZhiXuan 镜像",
       "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
       "ok": true,
-      "count": 10,
+      "count": 7,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "name": "Gslege 测速",
       "url": "https://bestcf.pages.dev/gslege/Cfxyz.txt",
       "ok": true,
-      "count": 12,
+      "count": 9,
       "error": ""
     },
     {
