@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-27 21:21:34 UTC",
+  "generated_at": "2026-12-28 01:34:45 UTC",
   "cloudflare_range_source": "live",
   "cloudflare_only": true,
   "counts": {
-    "ct": 66,
+    "ct": 26,
     "cu": 120,
-    "cmcc": 65,
-    "all": 282
+    "cmcc": 26,
+    "all": 228
   },
-  "healthy_sources": 16,
-  "failed_sources": 4,
-  "filtered_slow": 18,
+  "healthy_sources": 19,
+  "failed_sources": 1,
+  "filtered_slow": 15,
   "sources": [
     {
       "group": "ct",
       "group_title": "中国电信",
       "name": "CM 电信优选",
       "url": "https://addressesapi.090227.xyz/ct",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/ct"
+      "ok": true,
+      "count": 6,
+      "error": ""
     },
     {
       "group": "ct",
@@ -62,9 +62,9 @@
       "group_title": "中国移动",
       "name": "CM 移动优选",
       "url": "https://addressesapi.090227.xyz/cmcc",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/cmcc"
+      "ok": true,
+      "count": 6,
+      "error": ""
     },
     {
       "group": "cmcc",
@@ -82,16 +82,16 @@
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
       "ok": false,
       "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/CloudFlareYes"
+      "error": "500 Server Error: Internal Server Error for url: https://addressesapi.090227.xyz/CloudFlareYes"
     },
     {
       "group": "all",
       "group_title": "全部优选",
       "name": "ZhiXuan 镜像",
       "url": "https://addressesapi.090227.xyz/ip.164746.xyz",
-      "ok": false,
-      "count": 0,
-      "error": "404 Client Error: Not Found for url: https://addressesapi.090227.xyz/ip.164746.xyz"
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "group": "all",
@@ -126,7 +126,7 @@
       "name": "CFYes 三网",
       "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
       "ok": true,
-      "count": 12,
+      "count": 17,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
       "name": "LZJ 多地区",
       "url": "https://bestcf.pages.dev/lzj/all.txt",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
